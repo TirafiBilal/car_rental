@@ -1,0 +1,15 @@
+tirafibilal|Mercedes Class C|11|1/7/2026 11:27:24 PM|true
+tirafibilal|Dacia Logan|55|1/7/2026 11:32:47 PM|true|0642574955
+bilalo|Renault Clio 5|55|1/7/2026 11:33:21 PM|true|123456789
+tirafibilal|Opel Corsa|5|1/7/2026 11:35:11 PM|true|0642574955
+tirafibilal|Opel Corsa|5|1/7/2026 11:35:13 PM|true|0642574955
+tirafibilal|Ford Fiesta|5|1/7/2026 11:40:54 PM|true|0642574955
+tirafibilal|Renault Clio 5|5|1/7/2026 11:44:01 PM|true|0642574955
+tirafibilal|Renault Clio 5|1|1/7/2026 11:45:06 PM|false|0642574955
+tirafibilal|Peugeot 208|1|1/7/2026 11:45:17 PM|false|0642574955
+tirafibilal|Mercedes Class C|123|1/8/2026 12:07:11 AM|false|0642574955
+tirafibilal|Fiat Panda|1|1/8/2026 12:14:03 AM|false|0642574955
+tirafibilal|Hyundai i10|5|1/8/2026 12:14:10 AM|false|0642574955
+tirafibilal|Suzuki Swift|12|1/8/2026 12:14:19 AM|false|0642574955
+tirafibilal|Citroën C3|5|1/8/2026 12:14:28 AM|false|0642574955
+tirafibilal|Dacia Logan|1|1/8/2026 12:14:42 AM|false|0642574955

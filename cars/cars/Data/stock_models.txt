@@ -1,0 +1,33 @@
+Dacia Logan;6
+Renault Clio 5;7
+Peugeot 208;7
+Citroën C3;5
+Fiat Panda;4
+Hyundai i10;4
+Kia Picanto;4
+Toyota Yaris;6
+Ford Fiesta;3
+Opel Corsa;2
+Suzuki Swift;4
+Volkswagen Golf 8;4
+Hyundai Elantra;4
+Toyota Corolla;6
+Honda Civic;3
+Mazda 3;3
+Ford Focus;4
+Renault Megane;5
+Peugeot 308;4
+Audi A3;2
+BMW 1 Series;2
+Mercedes A-Class;3
+Mercedes Class C;1
+Range Rover Evoque;2
+BMW 3 Series;3
+Audi A4;3
+Volvo XC60;2
+Jaguar XE;1
+Alfa Romeo Giulia;1
+Tesla Model 3;2
+Lexus IS;2
+Porsche Macan;1
+Mercedes GLC;2
